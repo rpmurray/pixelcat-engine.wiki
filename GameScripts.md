@@ -65,3 +65,4 @@ An example of this might be a movement Behavior that causes a Renderable Feature
 
 # Notes
 * Game Scripts need to be implemented still!
+* A corollary to Game Scripts will be [[PixelCatScript]] (shorthand [[PCScript | PixelCatScript]]), a scripting language and interpreter that will, in part, support defining Game Scripts.  This will provide a convenient and simple mechanism for writing Game Scripts out in a simple pseudo-code like format.  These scripts, when loaded and interpreted by the [[PixelCat Engine | PixelCatEngine]] as part of game run-time processing, will result in fully functional and game code usable Game Scripts being generated and injected into the application.
