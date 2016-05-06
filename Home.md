@@ -1,4 +1,5 @@
 Welcome to the pixelcat-engine wiki!
 
-Concepts:
+Engine Concepts:
+* [[Game Objects|GameObjects]]
 * [[Game Scripts|GameScripts]]
